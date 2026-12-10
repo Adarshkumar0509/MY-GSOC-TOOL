@@ -1,7 +1,7 @@
 {
   "stats": {
-    "commits": 69,
-    "pullRequests": 20,
+    "commits": 67,
+    "pullRequests": 19,
     "issues": 3,
     "reviews": 0
   },
@@ -37,5 +37,5 @@
       "url": "https://github.com/OWASP/cornucopia/pull/3591"
     }
   ],
-  "lastUpdated": "2026-12-09T09:14:05.954Z"
+  "lastUpdated": "2026-12-10T12:40:13.195Z"
 }
