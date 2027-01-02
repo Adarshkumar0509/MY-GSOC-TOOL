@@ -1,11 +1,17 @@
 {
   "stats": {
-    "commits": 59,
-    "pullRequests": 15,
-    "issues": 4,
+    "commits": 64,
+    "pullRequests": 16,
+    "issues": 6,
     "reviews": 0
   },
   "contributions": [
+    {
+      "title": "fix start_game race condition with atomic update",
+      "description": "Pull Request #4115 in OWASP/cornucopia",
+      "date": "2027-01-01T11:28:38Z",
+      "url": "https://github.com/OWASP/cornucopia/pull/4115"
+    },
     {
       "title": "integrate pdf-decks into pre-release and release pipelines",
       "description": "Pull Request #3750 in OWASP/cornucopia",
@@ -29,13 +35,7 @@
       "description": "Pull Request #3643 in OWASP/cornucopia",
       "date": "2026-10-20T17:24:18Z",
       "url": "https://github.com/OWASP/cornucopia/pull/3643"
-    },
-    {
-      "title": "fix: validate null bytes in capec_map_enricher CLI arguments",
-      "description": "Pull Request #3591 in OWASP/cornucopia",
-      "date": "2026-10-10T11:38:39Z",
-      "url": "https://github.com/OWASP/cornucopia/pull/3591"
     }
   ],
-  "lastUpdated": "2027-01-01T05:04:03.515Z"
+  "lastUpdated": "2027-01-02T04:37:52.086Z"
 }
